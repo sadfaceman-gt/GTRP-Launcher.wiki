@@ -1,0 +1,1 @@
+> Powered by Growtopia Resprite Project - All resprites are "client-side" modifications. Modified textures will only appear on your client, and everyone else will not see the resprite, unless they also have the same resprites
