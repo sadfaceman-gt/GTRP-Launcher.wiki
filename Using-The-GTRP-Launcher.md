@@ -3,7 +3,7 @@ Upon opening the GTRP Launcher, this screen should be visible.
 ![image](https://user-images.githubusercontent.com/51814481/162574240-ba3b6afe-9dab-45d2-803d-efe3e98c8992.png)
 Every element here has been labelled for the following explanation :
 #### (1) Logo
-The logo of Growtopia Resprite Project. Clicking this image leads to the GitHub GTRP Loader landing page.
+The logo of Growtopia Resprite Project. Clicking this image leads to the GitHub GTRP Launcher landing page.
 #### (2) Title
 The GTRP Launcher title. It shows the current version of GTRP Launcher.
 #### (3) Launch GTRP
@@ -26,16 +26,16 @@ This box is a log for every activity from the launcher, client, and vCache. Erro
 The GTRP Launcher settings, which determines its behavior when launching the client.
 
 ## Installing a resprite package
-A resprite package comes in two file formats, `.gtrp` or `.gpak`. To install a resprite, click the "Install Resprite" button and follow the instruction. If the selected resprite file is invalid or contains missing files, an error will be shown on the logs. It will also give a warning if the resprite is already installed, or if the resprite version is lower than the current loader version.
+A resprite package comes in two file formats, `.gtrp` or `.gpak`. To install a resprite, click the "Install Resprite" button and follow the instruction. If the selected resprite file is invalid or contains missing files, an error will be shown on the logs. It will also give a warning if the resprite is already installed, or if the resprite version is lower than the current launcher version.
 
-Table for compatible resprite and loader version
-| Loader version | Require resprite version |
+Table for compatible resprite and launcher version
+| Launcher version | Require resprite version |
 | ------------ | ------------ |
 | 2.0 | 2.0 |
 | 2.1 | 2.0+ |
 | 2.2 | 2.2 |
 | 3.0 | 2.2+ |
-*Note : `.gpak` packages can only be opened with GTRP Loader 3.0 and above.*
+*Note : `.gpak` packages can only be opened with GTRP Launcher 3.0 and above.*
 
 After a resprite package has been installed, it will appear on the resprites list. Resprites are located in `Growtopia\.GTRP\Resprites`, though it's highly not recommended to tamper with the files as it can break the resprite.
 
@@ -48,7 +48,10 @@ When a resprite is obsolete or no longer in use, they can be deleted. To delete 
 ## Settings
 The GTRP Launcher contains four settings. They can be toggled on or off by clicking the checkboxes.
 #### (1) Launch as administrator
-On as default. Disabling this gets rid of prompts to launch the client as administrator, but this may cause issues with vCache not properly loading certain resprites.
+On as default. When enabled, the client will always launch as an administrator. It will display a prompt if not already one. Disabling this may cause issues with vCache not properly loading certain resprites.
 #### (2) List resprites upon startup
 On as default. When enabled, launching the client will list every whitelisted resprites before loading them.
 #### (3) Launch GTRP upon startup
+Off as default. When enabled, opening the launcher would immediately launch the GTRP Client, without having to click the "Launch GTRP" button. If a launcher is already active when another launcher is opened, the second launcher will ignore this setting.
+#### (4) Close launcher after closing GTRP
+Off as default. When enabled, closing the client will immediately close the GTRP launcher afterwards.
