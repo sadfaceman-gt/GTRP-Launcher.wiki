@@ -12,7 +12,7 @@ Clicking this button launches the GTRP Client. Note that the launcher cannot ins
 Clicking this button allows for installing a resprite package.
 #### (5) Close Launcher
 Clicking this button closes the launcher. Note that the launcher cannot be closed while any action is active.
-#### (6) Resprite list
+#### (6) Resprites list
 This list contains every currently active resprite. Below each resprite name is their status, either `[ Loaded ]`(Whitelisted) or `[Unloaded]`(Blacklisted). Clicking on a resprite name will show its info on the info box
 #### (7) Info Box
 This box contains the info of the currently selected resprite from the resprite list, or when installing a new resprite. 
@@ -35,5 +35,20 @@ Table for compatible resprite and loader version
 | 2.1 | 2.0+ |
 | 2.2 | 2.2 |
 | 3.0 | 2.2+ |
+*Note : `.gpak` packages can only be opened with GTRP Loader 3.0 and above.*
 
-After a resprite package has been installed, it will appear on the resprite list. Resprites are located in `Growtopia\.GTRP\Resprites`, though it s highly not recommended to tamper with the files as it can break the resprites.
+After a resprite package has been installed, it will appear on the resprites list. Resprites are located in `Growtopia\.GTRP\Resprites`, though it's highly not recommended to tamper with the files as it can break the resprite.
+
+## Blacklisting a resprite
+Resprites can be blacklisted (or unloaded) so that the client will ignore them while loading the resprites for use. This status is shown below the resprite's name on the resprites list. To toggle this status, select the resprite from the resprites list and click "Toggle". The blacklist can be found in `Growtopia\.GTRP\Blacklist`
+
+## Deleting a resprite
+When a resprite is obsolete or no longer in use, they can be deleted. To delete a resprite, select the resprite from the resprites list and click "Delete". You will be shown a corfirmation box first before deletion. After a resprite is deleted, they cannot be restored and must be reinstalled.
+
+## Settings
+The GTRP Launcher contains four settings. They can be toggled on or off by clicking the checkboxes.
+#### (1) Launch as administrator
+On as default. Disabling this gets rid of prompts to launch the client as administrator, but this may cause issues with vCache not properly loading certain resprites.
+#### (2) List resprites upon startup
+On as default. When enabled, launching the client will list every whitelisted resprites before loading them.
+#### (3) Launch GTRP upon startup
