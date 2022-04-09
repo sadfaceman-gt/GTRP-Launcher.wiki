@@ -1,5 +1,3 @@
-# Growtopia Resprite Project Launcher
-
 The GTRP Launcher is a versatile launcher that controls and launches GTRP, a Growtopia pseudomod that allows loading custom resprites. GTRP Launcher has built-in features to install, delete, toggle, and load custom Growtopia resprites.
 
 GTRP Launcher currently only supports Windows.
