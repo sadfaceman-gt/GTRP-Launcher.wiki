@@ -43,7 +43,7 @@ After a resprite package has been installed, it will appear on the resprites lis
 Resprites can be blacklisted (or unloaded) so that the client will ignore them while loading the resprites for use. This status is shown below the resprite's name on the resprites list. To toggle this status, select the resprite from the resprites list and click "Toggle". The blacklist can be found in `Growtopia\.GTRP\Blacklist`
 
 ## Deleting a resprite
-When a resprite is obsolete or no longer in use, they can be deleted. To delete a resprite, select the resprite from the resprites list and click "Delete". You will be shown a corfirmation box first before deletion. After a resprite is deleted, they cannot be restored and must be reinstalled.
+When a resprite is obsolete or no longer in use, they can be deleted. To delete a resprite, select the resprite from the resprites list and click "Delete". You will be shown a confirmation box first before deletion. After a resprite is deleted, they cannot be restored and must be reinstalled.
 
 ## Settings
 The GTRP Launcher contains four settings. They can be toggled on or off by clicking the checkboxes.
