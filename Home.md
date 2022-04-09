@@ -6,7 +6,7 @@ GTRP Launcher currently only supports Windows.
 
 This wiki will mostly reference information regarding the latest release of GTRP Loader (3.0)
 
-##Getting Started
+## Getting Started
 #### The Launcher
 The GTRP Launcher is based on [AutoHotkey](https://www.autohotkey.com "Install AutoHotkey"), a macro-creation tool that is used here thanks to its powerful GUI and file manipulation capabilities. The launcher can install and delete resprites, toggle them to be blacklisted or whitelisted from the client, and to launch the client itself.
 
@@ -16,10 +16,10 @@ The latest release of GTRP Launcher can be found on the [releases](https://githu
 
 To install the GTRP Launcher, simply extract or drag-and-drop these two items into your Growtopia installation folder
 
-####The Client
+#### The Client
 
 The GTRP Client is built into the launcher itself. The client's task is to load resprites, ensure that they don't get unloaded by Growtopia while in-use (this is the task of vCache, which is built into the client), and to unload them after use. The client can be launched from the launcher.
 
-####The Resprites
+#### The Resprites
 
 Resprites are files (predominantly assets/`.rttex` files and audio files) that can change the vanilla appearance of Growtopia. They are usually packed in `.gpak` or `.gtrp` format, which can be installed using the Launcher. Resprites are loaded by the client, and can be blacklisted in order to not load them.
