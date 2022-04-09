@@ -26,4 +26,14 @@ This box is a log for every activity from the launcher, client, and vCache. Erro
 The GTRP Launcher settings, which determines its behavior when launching the client.
 
 ## Installing a resprite package
-A resprite package comes in two file formats, `.gtrp` or `.gpak`. To install a resprite
+A resprite package comes in two file formats, `.gtrp` or `.gpak`. To install a resprite, click the "Install Resprite" button and follow the instruction. If the selected resprite file is invalid or contains missing files, an error will be shown on the logs. It will also give a warning if the resprite is already installed, or if the resprite version is lower than the current loader version.
+
+Table for compatible resprite and loader version
+| Loader version | Require resprite version |
+| ------------ | ------------ |
+| 2.0 | 2.0 |
+| 2.1 | 2.0+ |
+| 2.2 | 2.2 |
+| 3.0 | 2.2+ |
+
+After a resprite package has been installed, it will appear on the resprite list. Resprites are located in `Growtopia\.GTRP\Resprites`, though it s highly not recommended to tamper with the files as it can break the resprites.
